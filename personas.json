@@ -1,0 +1,57 @@
+[
+  {
+    "id": "anna",
+    "name": "Anna (Lansia, Font Besar)",
+    "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
+    "goal": "Explore the main flow and try to complete the primary task without getting confused.",
+    "locale": "en-US",
+    "device": {
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "malik",
+    "name": "Malik (Cepat, Dark Mode)",
+    "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
+    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
+    "locale": "en-US",
+    "device": {
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "grace",
+    "name": "Grace (Low Vision, Font 200%)",
+    "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
+    "goal": "Read every screen and complete one task without text being cut off or overlapping.",
+    "locale": "en-US",
+    "device": {
+      "font_scale": 2.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "layla",
+    "name": "Layla (RTL / Arabic)",
+    "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
+    "goal": "Do the main task end to end and check that text, icons, and layouts handle RTL or long translations cleanly.",
+    "locale": "ar-EG",
+    "device": {
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "budi",
+    "name": "Budi (Pengguna Indonesia, Mode Gelap)",
+    "profile": "Office worker, 32, uses Indonesian locale and dark mode, impatient with slow loading.",
+    "goal": "Navigate through the app, test form inputs, and check for untranslated text or broken dark mode contrast.",
+    "locale": "id-ID",
+    "device": {
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  }
+]
